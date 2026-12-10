@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112128286684004352",
+        "3_2112128299652763649",
+        "3_2112128312051146752"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "conversation_id": "2112128318703354336",
+    "created_at": "2026-10-19T10:26:47.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:26:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112128318703354336"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VkLjZ2x617",
+          "end": 39,
+          "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+          "media_key": "3_2112128286684004352",
+          "start": 16,
+          "url": "https://t.co/VkLjZ2x617"
+        },
+        {
+          "display_url": "pic.x.com/VkLjZ2x617",
+          "end": 39,
+          "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+          "media_key": "3_2112128299652763649",
+          "start": 16,
+          "url": "https://t.co/VkLjZ2x617"
+        },
+        {
+          "display_url": "pic.x.com/VkLjZ2x617",
+          "end": 39,
+          "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+          "media_key": "3_2112128312051146752",
+          "start": 16,
+          "url": "https://t.co/VkLjZ2x617"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112128318703354336",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112128286684004352"
+      },
+      {
+        "media_key": "3_2112128299652763649"
+      },
+      {
+        "media_key": "3_2112128312051146752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "啊我把我画的这个删了重发一下。 https://t.co/VkLjZ2x617"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2112128286684004352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_JfHfawAAWyGQ.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2112128299652763649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_Jf3zaUAEYnpA.jpg",
+        "width": 3072
+      },
+      {
+        "height": 1589,
+        "media_key": "3_2112128312051146752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_Jgl_aoAAWa_6.jpg",
+        "width": 1465
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112128286684004352",
+            "3_2112128299652763649",
+            "3_2112128312051146752"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "conversation_id": "2112128318703354336",
+        "created_at": "2026-10-19T10:26:47.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112128318703354336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VkLjZ2x617",
+              "end": 39,
+              "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+              "media_key": "3_2112128286684004352",
+              "start": 16,
+              "url": "https://t.co/VkLjZ2x617"
+            },
+            {
+              "display_url": "pic.x.com/VkLjZ2x617",
+              "end": 39,
+              "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+              "media_key": "3_2112128299652763649",
+              "start": 16,
+              "url": "https://t.co/VkLjZ2x617"
+            },
+            {
+              "display_url": "pic.x.com/VkLjZ2x617",
+              "end": 39,
+              "expanded_url": "https://x.com/lzh20100626hh/status/2112128318703354336/photo/1",
+              "media_key": "3_2112128312051146752",
+              "start": 16,
+              "url": "https://t.co/VkLjZ2x617"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112128318703354336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112128286684004352"
+          },
+          {
+            "media_key": "3_2112128299652763649"
+          },
+          {
+            "media_key": "3_2112128312051146752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊我把我画的这个删了重发一下。 https://t.co/VkLjZ2x617"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2112128318703354336",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 428,
+          "like_count": 2314,
+          "listed_count": 0,
+          "media_count": 217,
+          "tweet_count": 1895
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

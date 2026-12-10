@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122605807254872064"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "conversation_id": "2122605830172446990",
+    "created_at": "2026-11-17T08:20:40.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:20:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122605830172446990"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/865xVl7svw",
+          "end": 67,
+          "expanded_url": "https://x.com/lzh20100626hh/status/2122605830172446990/video/1",
+          "media_key": "13_2122605807254872064",
+          "start": 44,
+          "url": "https://t.co/865xVl7svw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122605830172446990",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122605807254872064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在化妆课前一天哭肿眼睛，把一次心理咨询做成了两次，但还是没有得到一个合理的办法和解释： https://t.co/865xVl7svw"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7154,
+        "height": 1280,
+        "media_key": "13_2122605807254872064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122605807254872064/img/bDtjSmpXAj0IZFI-.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122605807254872064/vid/avc1/320x568/nEVv1DPu1F0SAUNk.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122605807254872064/vid/avc1/480x852/M4fJqg9Qh1nDS4cn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122605807254872064/vid/avc1/720x1280/atRM8xffgcXzTLY1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122605807254872064/pl/aIFMZfOmpVkRT1jj.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122605807254872064"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "conversation_id": "2122605830172446990",
+        "created_at": "2026-11-17T08:20:40.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:20:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122605830172446990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/865xVl7svw",
+              "end": 67,
+              "expanded_url": "https://x.com/lzh20100626hh/status/2122605830172446990/video/1",
+              "media_key": "13_2122605807254872064",
+              "start": 44,
+              "url": "https://t.co/865xVl7svw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122605830172446990",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122605807254872064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在化妆课前一天哭肿眼睛，把一次心理咨询做成了两次，但还是没有得到一个合理的办法和解释： https://t.co/865xVl7svw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2122605830172446990",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 434,
+          "like_count": 2455,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 2007
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

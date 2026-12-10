@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2112185709595677169",
+    "created_at": "2026-10-19T14:14:50.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:14:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112185709595677169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1945331416528539649",
+          "start": 3,
+          "username": "bpmiea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112185709595677169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111824036397555973",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bpmiea: 美国叛逆少年吸冰毒，日韩叛逆少年抽大麻，中国叛逆少年带状疱疹后神经痛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2112185709595677169",
+        "created_at": "2026-10-19T14:14:50.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:14:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112185709595677169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1945331416528539649",
+              "start": 3,
+              "username": "bpmiea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112185709595677169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111824036397555973",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bpmiea: 美国叛逆少年吸冰毒，日韩叛逆少年抽大麻，中国叛逆少年带状疱疹后神经痛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945331416528539649",
+        "conversation_id": "2111824036397555973",
+        "created_at": "2026-10-18T14:17:40.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111824036397555973"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111824036397555973",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5271,
+          "like_count": 221,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "美国叛逆少年吸冰毒，日韩叛逆少年抽大麻，中国叛逆少年带状疱疹后神经痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2112185709595677169",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 431,
+          "like_count": 2332,
+          "listed_count": 0,
+          "media_count": 217,
+          "tweet_count": 1902
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-16T03:55:59.000Z",
+        "description": "Hoping that one day they'll lead me to u",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gfw.wtf",
+                "end": 23,
+                "expanded_url": "http://gfw.wtf",
+                "start": 0,
+                "url": "https://t.co/aBeazZAcUb"
+              }
+            ]
+          }
+        },
+        "id": "1945331416528539649",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2111824036397555973",
+        "name": "叶洛夜。",
+        "pinned_tweet_id": "2097595680273621130",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945331416528539649/1789402828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108205963174195200/iA7dK6_p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2663,
+          "following_count": 819,
+          "like_count": 1331,
+          "listed_count": 0,
+          "media_count": 254,
+          "tweet_count": 1769
+        },
+        "url": "https://t.co/aBeazZAcUb",
+        "username": "bpmiea",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118097476733550592",
+        "3_2118097488825733120"
+      ],
+      "media_source_tweet_id": [
+        "2118097498640453667",
+        "2118097498640453667"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119426104838816047",
+    "created_at": "2026-11-08T13:45:35.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T14:45:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119426104838816047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2114973531176112128",
+          "start": 3,
+          "username": "Yuki1161_pcpy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uoM1VTHNmW",
+          "end": 125,
+          "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+          "media_key": "3_2118097476733550592",
+          "start": 102,
+          "url": "https://t.co/uoM1VTHNmW"
+        },
+        {
+          "display_url": "pic.x.com/uoM1VTHNmW",
+          "end": 125,
+          "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+          "media_key": "3_2118097488825733120",
+          "start": 102,
+          "url": "https://t.co/uoM1VTHNmW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119426104838816047",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118097476733550592"
+      },
+      {
+        "media_key": "3_2118097488825733120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 99
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118097498640453667",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_pcpy: 不幸的，岐哥9世已经无法与您互动，让我们为他默哀八秒钟\n求互关帮转.....巡回、、、、\n转发关注 评论抽5个8.8r  100fo之后开奖\n\n帮助悲惨老实人，请🥺 https://t.co/uoM1VTHNmW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3596,
+        "media_key": "3_2118097476733550592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-btRawAAb8T1.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3826,
+        "media_key": "3_2118097488825733120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-caUa0AADIRN.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118097476733550592",
+            "3_2118097488825733120"
+          ],
+          "media_source_tweet_id": [
+            "2118097498640453667",
+            "2118097498640453667"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119426104838816047",
+        "created_at": "2026-11-08T13:45:35.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:45:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119426104838816047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2114973531176112128",
+              "start": 3,
+              "username": "Yuki1161_pcpy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 125,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097476733550592",
+              "start": 102,
+              "url": "https://t.co/uoM1VTHNmW"
+            },
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 125,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097488825733120",
+              "start": 102,
+              "url": "https://t.co/uoM1VTHNmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119426104838816047",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118097476733550592"
+          },
+          {
+            "media_key": "3_2118097488825733120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 99
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118097498640453667",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_pcpy: 不幸的，岐哥9世已经无法与您互动，让我们为他默哀八秒钟\n求互关帮转.....巡回、、、、\n转发关注 评论抽5个8.8r  100fo之后开奖\n\n帮助悲惨老实人，请🥺 https://t.co/uoM1VTHNmW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118097476733550592",
+            "3_2118097488825733120"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118097498640453667",
+        "created_at": "2026-11-04T21:46:10.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118097498640453667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097476733550592",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            },
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097488825733120",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118097498640453667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118097476733550592"
+          },
+          {
+            "media_key": "3_2118097488825733120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4710,
+          "like_count": 152,
+          "quote_count": 3,
+          "reply_count": 67,
+          "retweet_count": 99
+        },
+        "reply_settings": "everyone",
+        "text": "不幸的，岐哥9世已经无法与您互动，让我们为他默哀八秒钟\n求互关帮转.....巡回、、、、\n转发关注 评论抽5个8.8r  100fo之后开奖\n\n帮助悲惨老实人，请🥺 https://t.co/uoM1VTHNmW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2119426104838816047",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 434,
+          "like_count": 2429,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 1984
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2119352885083361511",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1794128113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114974933390622720/6_UMDm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 137,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

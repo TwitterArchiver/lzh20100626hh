@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2122608697881116826",
+    "created_at": "2026-11-17T08:32:04.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:32:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122608697881116826"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aberyoheiabe/s…",
+          "end": 135,
+          "expanded_url": "https://twitter.com/aberyoheiabe/status/2122552856956014762",
+          "start": 112,
+          "url": "https://t.co/Uh9c2Hfwic"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122608697881116826",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122552856956014762",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你知道🤔吗❓\n你🫵服用🍽️的每1️⃣毫克普瑞巴林💊，都会原封不动🕳️地从尿液🥵里排出🧪，穿过污水处理🚽和大自然🌍的水循环🌊，最终进入🚰到每一个😨动物🐱🐔🐟体内🤯。保护♻️我们的🤑环境🏞️，从拒绝🈲滥用🅾️普瑞巴林💊开始❗️ https://t.co/Uh9c2Hfwic"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2122608697881116826",
+        "created_at": "2026-11-17T08:32:04.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122608697881116826"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aberyoheiabe/s…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/aberyoheiabe/status/2122552856956014762",
+              "start": 112,
+              "url": "https://t.co/Uh9c2Hfwic"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122608697881116826",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122552856956014762",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你知道🤔吗❓\n你🫵服用🍽️的每1️⃣毫克普瑞巴林💊，都会原封不动🕳️地从尿液🥵里排出🧪，穿过污水处理🚽和大自然🌍的水循环🌊，最终进入🚰到每一个😨动物🐱🐔🐟体内🤯。保护♻️我们的🤑环境🏞️，从拒绝🈲滥用🅾️普瑞巴林💊开始❗️ https://t.co/Uh9c2Hfwic"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047879211168493568",
+        "conversation_id": "2122552856956014762",
+        "created_at": "2026-11-17T04:50:10.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:50:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122552856956014762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Kumorimomoko/s…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/Kumorimomoko/status/2122355427627217308",
+              "start": 112,
+              "url": "https://t.co/fSZByDgrTD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122552856956014762",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 573,
+          "like_count": 20,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122355427627217308",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你知道🤔吗❓\n你🫵服用🍽️的每1️⃣毫克普瑞巴林💊，都会原封不动🕳️地从尿液🥵里排出🧪，穿过污水处理🚽和大自然🌍的水循环🌊，最终进入🚰到每一个😨动物🐱🐔🐟体内🤯。保护♻️我们的🤑环境🏞️，从拒绝🈲滥用🅾️普瑞巴林💊开始❗️ https://t.co/fSZByDgrTD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "＝鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2122608697881116826",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 435,
+          "like_count": 2456,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 2008
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T03:24:13.000Z",
+        "description": "⊹ すずめ ⊹ 前世：@aberyoheiabe⌇三代目：@aberyoheiszm⌇𝟢𝟧⌇天使/水色界隈 🫧\nメンヘラ  ✟  依存症  ✟  〇Ð ✟ お掃除 💉\n​*⑅୨୧  無言フォローでお迎え​  ୨୧⑅* \n​他担・他界隈様◎同担◎\nこの子@orangevnbのハハだよ☆看成分互fo！！\n🦋↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "aberyoheiabe"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "aberyoheiszm"
+              },
+              {
+                "end": 136,
+                "start": 126,
+                "username": "orangevnb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/aberyo…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/aberyoheiskm.bsky.social",
+                "start": 0,
+                "url": "https://t.co/8Sfw0dOLQB"
+              }
+            ]
+          }
+        },
+        "id": "2047879211168493568",
+        "is_identity_verified": false,
+        "location": "地獄の監禁室",
+        "most_recent_tweet_id": "2122602982168543417",
+        "name": "⊹ SUZUME ⊹🩵（寻回互fo）",
+        "pinned_tweet_id": "2115326779162607988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047879211168493568/1777087553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047885258499162112/U69oegBR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 755,
+          "following_count": 633,
+          "like_count": 5585,
+          "listed_count": 2,
+          "media_count": 137,
+          "tweet_count": 2197
+        },
+        "url": "https://t.co/8Sfw0dOLQB",
+        "username": "aberyoheiabe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

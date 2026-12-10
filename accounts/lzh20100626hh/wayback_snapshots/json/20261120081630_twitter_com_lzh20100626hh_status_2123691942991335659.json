@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2123691942991335659",
+    "created_at": "2026-11-20T08:16:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T09:16:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123691942991335659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2082437931290267648",
+          "start": 3,
+          "username": "Kinzyful"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123691942991335659",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123350418113925237",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @Kinzyful: 兄弟吞一粒，那我就吞两粒，\n兄弟吞两粒，那我就吞四粒，\n兄弟吞四粒，那我就吞八粒，\n兄弟吞八粒，我就吞16粒，\n兄弟吞16粒，我就吞32粒，\n兄弟吞32粒，我就吞64粒，\n兄弟吞64粒，我就吞128粒，\n兄弟吞128粒，我就吞256粒，\n兄弟吞256…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2123691942991335659",
+        "created_at": "2026-11-20T08:16:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:16:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123691942991335659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2082437931290267648",
+              "start": 3,
+              "username": "Kinzyful"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123691942991335659",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123350418113925237",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @Kinzyful: 兄弟吞一粒，那我就吞两粒，\n兄弟吞两粒，那我就吞四粒，\n兄弟吞四粒，那我就吞八粒，\n兄弟吞八粒，我就吞16粒，\n兄弟吞16粒，我就吞32粒，\n兄弟吞32粒，我就吞64粒，\n兄弟吞64粒，我就吞128粒，\n兄弟吞128粒，我就吞256粒，\n兄弟吞256…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082437931290267648",
+        "conversation_id": "2123350418113925237",
+        "created_at": "2026-11-19T09:39:24.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:39:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123350418113925237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123350418113925237",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 45838,
+          "like_count": 526,
+          "quote_count": 7,
+          "reply_count": 30,
+          "retweet_count": 55
+        },
+        "reply_settings": "other",
+        "text": "兄弟吞一粒，那我就吞两粒，\n兄弟吞两粒，那我就吞四粒，\n兄弟吞四粒，那我就吞八粒，\n兄弟吞八粒，我就吞16粒，\n兄弟吞16粒，我就吞32粒，\n兄弟吞32粒，我就吞64粒，\n兄弟吞64粒，我就吞128粒，\n兄弟吞128粒，我就吞256粒，\n兄弟吞256粒，我就吞512粒，\n兄弟吞4482粒，我就吞8964粒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "＝鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2123691942991335659",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 435,
+          "like_count": 2459,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 2010
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-29T12:09:04.000Z",
+        "description": "But you don't know what it is to store up a whole lot of details and then come upon something real",
+        "id": "2082437931290267648",
+        "is_identity_verified": false,
+        "location": "裂缝",
+        "most_recent_tweet_id": "2123689735910760891",
+        "name": "mistletoe",
+        "pinned_tweet_id": "2110173069235118331",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082437931290267648/1794680608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121682911380529152/hkEfz4Fp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 191,
+          "like_count": 3685,
+          "listed_count": 0,
+          "media_count": 250,
+          "tweet_count": 1433
+        },
+        "url": "",
+        "username": "Kinzyful",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

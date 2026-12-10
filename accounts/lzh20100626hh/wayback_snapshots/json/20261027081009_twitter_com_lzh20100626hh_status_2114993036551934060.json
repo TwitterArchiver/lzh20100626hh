@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2114701590498283556",
+    "created_at": "2026-10-27T08:10:09.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:10:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114993036551934060"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2093125149276934144",
+          "start": 0,
+          "username": "linglingsama_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114993036551934060",
+    "in_reply_to_user_id": "2093125149276934144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114817376587854121",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linglingsama_9 宝宝谢谢你🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2114701590498283556",
+        "created_at": "2026-10-27T08:10:09.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:10:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114993036551934060"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2093125149276934144",
+              "start": 0,
+              "username": "linglingsama_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114993036551934060",
+        "in_reply_to_user_id": "2093125149276934144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114817376587854121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linglingsama_9 宝宝谢谢你🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093125149276934144",
+        "conversation_id": "2114701590498283556",
+        "created_at": "2026-10-26T20:32:08.000Z",
+        "display_text_range": [
+          15,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T21:32:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114817376587854121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2000658943144812548",
+              "start": 0,
+              "username": "lzh20100626hh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114817376587854121",
+        "in_reply_to_user_id": "2000658943144812548",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1931,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114701590498283556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lzh20100626hh 评论区玩梗的都死了 全家也死完了 觉得自己可幽默是不是😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2114993036551934060",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 560,
+          "following_count": 438,
+          "like_count": 2402,
+          "listed_count": 0,
+          "media_count": 225,
+          "tweet_count": 1953
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T23:55:57.000Z",
+        "description": "废话账号 女孩们我喜欢交朋友♪(´ε｀ )",
+        "id": "2093125149276934144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114817376587854121",
+        "name": "Linglingsama",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093125149276934144/1787875566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093127777507590144/mmp7kxEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 4,
+          "like_count": 1842,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "linglingsama_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

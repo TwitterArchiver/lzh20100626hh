@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2108805777083552073",
+    "created_at": "2026-10-10T06:24:11.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T07:24:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108805777083552073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1956418412047224832",
+          "start": 3,
+          "username": "SSsy2050495"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108805777083552073",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 95
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108462035101213010",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SSsy2050495: 心里有事，学历太低讲不出来"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2108805777083552073",
+        "created_at": "2026-10-10T06:24:11.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:24:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108805777083552073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1956418412047224832",
+              "start": 3,
+              "username": "SSsy2050495"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108805777083552073",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 95
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108462035101213010",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SSsy2050495: 心里有事，学历太低讲不出来"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1956418412047224832",
+        "conversation_id": "2108462035101213010",
+        "created_at": "2026-10-09T07:38:17.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T08:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108462035101213010"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108462035101213010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 32774,
+          "like_count": 872,
+          "quote_count": 14,
+          "reply_count": 100,
+          "retweet_count": 95
+        },
+        "reply_settings": "everyone",
+        "text": "心里有事，学历太低讲不出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "无🚪可以扩列但 ↓\n！！私信封了看不到消息也不能发消息！！\n微信也封了\n想加我扫置顶帖赞赏码备注微信号，0.01也可以，除封号都会通过",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2108805777083552073",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 433,
+          "like_count": 2297,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 1870
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-15T18:11:27.000Z",
+        "description": "心想事成",
+        "id": "1956418412047224832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108754206777909560",
+        "name": "yyuu",
+        "pinned_tweet_id": "2104208627812974947",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956418412047224832/1771023231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063222726337462272/CKF2JvKw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259,
+          "following_count": 37,
+          "like_count": 1878,
+          "listed_count": 2,
+          "media_count": 3,
+          "tweet_count": 116
+        },
+        "url": "",
+        "username": "SSsy2050495",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

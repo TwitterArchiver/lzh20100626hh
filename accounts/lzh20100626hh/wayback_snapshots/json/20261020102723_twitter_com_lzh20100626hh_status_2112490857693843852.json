@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2112482760879374804",
+    "created_at": "2026-10-20T10:27:23.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T11:27:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112490857693843852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1566598771160793088",
+          "start": 0,
+          "username": "MaruyamaKaeru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112490857693843852",
+    "in_reply_to_user_id": "1566598771160793088",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112482760879374804",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MaruyamaKaeru 🤤🤤🤤"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2112482730797944833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEL2etb0AEUQxA.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2112482747218640896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEL3b4bwAAv6u5.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2112482760879374804",
+        "created_at": "2026-10-20T10:27:23.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112490857693843852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1566598771160793088",
+              "start": 0,
+              "username": "MaruyamaKaeru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112490857693843852",
+        "in_reply_to_user_id": "1566598771160793088",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112482760879374804",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MaruyamaKaeru 🤤🤤🤤"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112482730797944833",
+            "3_2112482747218640896"
+          ]
+        },
+        "author_id": "1566598771160793088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112482760879374804",
+        "created_at": "2026-10-20T09:55:12.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:55:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112482760879374804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gv6qPs4FEb",
+              "end": 35,
+              "expanded_url": "https://x.com/MaruyamaKaeru/status/2112482760879374804/photo/1",
+              "media_key": "3_2112482730797944833",
+              "start": 12,
+              "url": "https://t.co/Gv6qPs4FEb"
+            },
+            {
+              "display_url": "pic.x.com/Gv6qPs4FEb",
+              "end": 35,
+              "expanded_url": "https://x.com/MaruyamaKaeru/status/2112482760879374804/photo/1",
+              "media_key": "3_2112482747218640896",
+              "start": 12,
+              "url": "https://t.co/Gv6qPs4FEb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112482760879374804",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112482730797944833"
+          },
+          {
+            "media_key": "3_2112482747218640896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "榴梿！🐸😋😋😈😈😍😍😍 https://t.co/Gv6qPs4FEb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2112490857693843852",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 433,
+          "like_count": 2343,
+          "listed_count": 0,
+          "media_count": 217,
+          "tweet_count": 1907
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T01:27:51.000Z",
+        "description": "🐸蛙/咖啡/She/They 🏳️‍⚧️MtX/酷儿/激素服用中 🍥04年/17年HRT 🧠BPD 👁️OD 🖤神秘neet族 💛邪恶裸露账号@CaffFrog \n💍爱人@shudesu00  😺闺蜜@Tsuki_NekoY 🍁姐妹@aki_yinQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "CaffFrog"
+              },
+              {
+                "end": 95,
+                "start": 85,
+                "username": "shudesu00"
+              },
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Tsuki_NekoY"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "aki_yinQ"
+              }
+            ]
+          }
+        },
+        "id": "1566598771160793088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112482760879374804",
+        "name": "wako",
+        "pinned_tweet_id": "2097047080758091986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566598771160793088/1781587517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066753837030060032/0o_5RUn4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 170,
+          "like_count": 4183,
+          "listed_count": 0,
+          "media_count": 269,
+          "tweet_count": 1609
+        },
+        "url": "",
+        "username": "MaruyamaKaeru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

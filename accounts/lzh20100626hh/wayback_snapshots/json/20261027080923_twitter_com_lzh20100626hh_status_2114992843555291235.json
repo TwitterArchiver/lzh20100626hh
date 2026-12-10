@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2114701590498283556",
+    "created_at": "2026-10-27T08:09:23.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:09:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114992843555291235"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1970723128071659520",
+          "start": 0,
+          "username": "bansthpure"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114992843555291235",
+    "in_reply_to_user_id": "1970723128071659520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114979594587816397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bansthpure 对！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2114701590498283556",
+        "created_at": "2026-10-27T08:09:23.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:09:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114992843555291235"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1970723128071659520",
+              "start": 0,
+              "username": "bansthpure"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114992843555291235",
+        "in_reply_to_user_id": "1970723128071659520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114979594587816397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bansthpure 对！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970723128071659520",
+        "conversation_id": "2114701590498283556",
+        "created_at": "2026-10-27T07:16:44.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:16:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114979594587816397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2000658943144812548",
+              "start": 0,
+              "username": "lzh20100626hh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114979594587816397",
+        "in_reply_to_user_id": "2000658943144812548",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 64,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114701590498283556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lzh20100626hh 我也有一样的遮瑕盘，挺便宜的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2114992843555291235",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 560,
+          "following_count": 438,
+          "like_count": 2399,
+          "listed_count": 0,
+          "media_count": 225,
+          "tweet_count": 1950
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-24T05:33:15.000Z",
+        "description": "thread：https://t.co/HT9SRHRvei",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "threads.com/@_ama_y0?igshi…",
+                "end": 30,
+                "expanded_url": "https://www.threads.com/@_ama_y0?igshid=NTc4MTIwNjQ2YQ==",
+                "start": 7,
+                "url": "https://t.co/HT9SRHRvei"
+              }
+            ]
+          }
+        },
+        "id": "1970723128071659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114981820169351540",
+        "name": "B",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970723128071659520/1779012364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055952939567788032/l2IteKal_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 54,
+          "like_count": 221,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 206
+        },
+        "url": "",
+        "username": "bansthpure",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

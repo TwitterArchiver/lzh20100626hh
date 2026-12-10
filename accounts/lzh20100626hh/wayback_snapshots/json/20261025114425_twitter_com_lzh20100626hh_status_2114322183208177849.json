@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114322171954868224"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "conversation_id": "2114322183208177849",
+    "created_at": "2026-10-25T11:44:25.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:44:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114322183208177849"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/E51gj7pLMB",
+          "end": 28,
+          "expanded_url": "https://x.com/lzh20100626hh/status/2114322183208177849/photo/1",
+          "media_key": "3_2114322171954868224",
+          "start": 5,
+          "url": "https://t.co/E51gj7pLMB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114322183208177849",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114322171954868224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我已成神 https://t.co/E51gj7pLMB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2114322171954868224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeU0DAaMAAUxjb.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114322171954868224"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "conversation_id": "2114322183208177849",
+        "created_at": "2026-10-25T11:44:25.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:44:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114322183208177849"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/E51gj7pLMB",
+              "end": 28,
+              "expanded_url": "https://x.com/lzh20100626hh/status/2114322183208177849/photo/1",
+              "media_key": "3_2114322171954868224",
+              "start": 5,
+              "url": "https://t.co/E51gj7pLMB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114322183208177849",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114322171954868224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我已成神 https://t.co/E51gj7pLMB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2114322183208177849",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 437,
+          "like_count": 2389,
+          "listed_count": 0,
+          "media_count": 222,
+          "tweet_count": 1938
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

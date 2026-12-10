@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113488718413930496"
+      ],
+      "media_source_tweet_id": [
+        "2113488742271111588"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "conversation_id": "2113993769934823920",
+    "created_at": "2026-10-24T13:59:25.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T14:59:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113993769934823920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "814245480",
+          "start": 3,
+          "username": "shaonvbing"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rxgpyttbXn",
+          "end": 58,
+          "expanded_url": "https://x.com/shaonvbing/status/2113488742271111588/video/1",
+          "media_key": "13_2113488718413930496",
+          "start": 35,
+          "url": "https://t.co/rxgpyttbXn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113993769934823920",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2113488718413930496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6795
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113488742271111588",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shaonvbing: 如果你觉得生活不易，可以看看刺猬交配 https://t.co/rxgpyttbXn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20347,
+        "height": 544,
+        "media_key": "13_2113488718413930496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113488718413930496/img/jfYErR-oYAV9MSCg.jpg",
+        "public_metrics": {
+          "view_count": 4072687
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113488718413930496/vid/avc1/476x270/kKUC0x5HJ9gbRia8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113488718413930496/vid/avc1/634x360/NXszIN7_t0TQE5Tn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113488718413930496/vid/avc1/960x544/cuFSA_0YT_eFfjfr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113488718413930496/pl/iVKi_9M5eHPxUQBj.m3u8?v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113488718413930496"
+          ],
+          "media_source_tweet_id": [
+            "2113488742271111588"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "conversation_id": "2113993769934823920",
+        "created_at": "2026-10-24T13:59:25.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T14:59:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113993769934823920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "814245480",
+              "start": 3,
+              "username": "shaonvbing"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxgpyttbXn",
+              "end": 58,
+              "expanded_url": "https://x.com/shaonvbing/status/2113488742271111588/video/1",
+              "media_key": "13_2113488718413930496",
+              "start": 35,
+              "url": "https://t.co/rxgpyttbXn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113993769934823920",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113488718413930496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6795
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113488742271111588",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shaonvbing: 如果你觉得生活不易，可以看看刺猬交配 https://t.co/rxgpyttbXn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113488718413930496"
+          ]
+        },
+        "author_id": "814245480",
+        "conversation_id": "2113488742271111588",
+        "created_at": "2026-10-23T04:32:37.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:32:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113488742271111588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxgpyttbXn",
+              "end": 42,
+              "expanded_url": "https://x.com/shaonvbing/status/2113488742271111588/video/1",
+              "media_key": "13_2113488718413930496",
+              "start": 19,
+              "url": "https://t.co/rxgpyttbXn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113488742271111588",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113488718413930496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15630,
+          "impression_count": 7215193,
+          "like_count": 82130,
+          "quote_count": 1377,
+          "reply_count": 819,
+          "retweet_count": 6795
+        },
+        "reply_settings": "everyone",
+        "text": "如果你觉得生活不易，可以看看刺猬交配 https://t.co/rxgpyttbXn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2113993769934823920",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 435,
+          "like_count": 2385,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 1937
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-09-10T01:41:41.000Z",
+        "description": "我当然会幸福、强大、所向披靡。",
+        "id": "814245480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113822828088963486",
+        "name": "少女病",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/814245480/1755001842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/565886419298570240/RBJf2TDO_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49341,
+          "following_count": 964,
+          "like_count": 24391,
+          "listed_count": 165,
+          "media_count": 6405,
+          "tweet_count": 91849
+        },
+        "url": "",
+        "username": "shaonvbing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

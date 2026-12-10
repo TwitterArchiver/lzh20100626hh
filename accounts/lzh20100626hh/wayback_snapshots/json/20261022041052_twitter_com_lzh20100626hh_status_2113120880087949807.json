@@ -1,0 +1,492 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112896631607902208",
+        "3_2112896659336429568",
+        "3_2112896674599432192"
+      ],
+      "media_source_tweet_id": [
+        "2112896698322469128",
+        "2112896698322469128",
+        "2112896698322469128"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113120880087949807",
+    "created_at": "2026-10-22T04:10:52.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T05:10:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113120880087949807"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 62,
+          "start": 58,
+          "tag": "爸爸活"
+        },
+        {
+          "end": 67,
+          "start": 63,
+          "tag": "妈妈活"
+        },
+        {
+          "end": 73,
+          "start": 68,
+          "tag": "电子女友"
+        },
+        {
+          "end": 77,
+          "start": 74,
+          "tag": "线下"
+        },
+        {
+          "end": 82,
+          "start": 78,
+          "tag": "门槛妹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1877393089209516032",
+          "start": 3,
+          "username": "uomiyouyu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8kS5zEQSyU",
+          "end": 106,
+          "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+          "media_key": "3_2112896631607902208",
+          "start": 83,
+          "url": "https://t.co/8kS5zEQSyU"
+        },
+        {
+          "display_url": "pic.x.com/8kS5zEQSyU",
+          "end": 106,
+          "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+          "media_key": "3_2112896659336429568",
+          "start": 83,
+          "url": "https://t.co/8kS5zEQSyU"
+        },
+        {
+          "display_url": "pic.x.com/8kS5zEQSyU",
+          "end": 106,
+          "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+          "media_key": "3_2112896674599432192",
+          "start": 83,
+          "url": "https://t.co/8kS5zEQSyU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113120880087949807",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112896631607902208"
+      },
+      {
+        "media_key": "3_2112896659336429568"
+      },
+      {
+        "media_key": "3_2112896674599432192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112896698322469128",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uomiyouyu: 晚上好，早上好，こんばんは、こんにちは\n我想要钱，我需要OD🤲\n欢迎同类互fo互转喵\n#爸爸活 #妈妈活 #电子女友 #线下 #门槛妹 https://t.co/8kS5zEQSyU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2880,
+        "media_key": "3_2112896631607902208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKESrYbwAAxA2k.jpg",
+        "width": 2160
+      },
+      {
+        "height": 2521,
+        "media_key": "3_2112896659336429568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKEUSrbgAAIlWL.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2880,
+        "media_key": "3_2112896674599432192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKEVLiacAAE_Ou.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112896631607902208",
+            "3_2112896659336429568",
+            "3_2112896674599432192"
+          ],
+          "media_source_tweet_id": [
+            "2112896698322469128",
+            "2112896698322469128",
+            "2112896698322469128"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113120880087949807",
+        "created_at": "2026-10-22T04:10:52.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T05:10:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113120880087949807"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 58,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 67,
+              "start": 63,
+              "tag": "妈妈活"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "电子女友"
+            },
+            {
+              "end": 77,
+              "start": 74,
+              "tag": "线下"
+            },
+            {
+              "end": 82,
+              "start": 78,
+              "tag": "门槛妹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1877393089209516032",
+              "start": 3,
+              "username": "uomiyouyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 106,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896631607902208",
+              "start": 83,
+              "url": "https://t.co/8kS5zEQSyU"
+            },
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 106,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896659336429568",
+              "start": 83,
+              "url": "https://t.co/8kS5zEQSyU"
+            },
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 106,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896674599432192",
+              "start": 83,
+              "url": "https://t.co/8kS5zEQSyU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113120880087949807",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112896631607902208"
+          },
+          {
+            "media_key": "3_2112896659336429568"
+          },
+          {
+            "media_key": "3_2112896674599432192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112896698322469128",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uomiyouyu: 晚上好，早上好，こんばんは、こんにちは\n我想要钱，我需要OD🤲\n欢迎同类互fo互转喵\n#爸爸活 #妈妈活 #电子女友 #线下 #门槛妹 https://t.co/8kS5zEQSyU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112896631607902208",
+            "3_2112896659336429568",
+            "3_2112896674599432192"
+          ]
+        },
+        "author_id": "1877393089209516032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112896698322469128",
+        "created_at": "2026-10-21T13:20:03.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:20:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112896698322469128"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 47,
+              "start": 43,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 52,
+              "start": 48,
+              "tag": "妈妈活"
+            },
+            {
+              "end": 58,
+              "start": 53,
+              "tag": "电子女友"
+            },
+            {
+              "end": 62,
+              "start": 59,
+              "tag": "线下"
+            },
+            {
+              "end": 67,
+              "start": 63,
+              "tag": "门槛妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 91,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896631607902208",
+              "start": 68,
+              "url": "https://t.co/8kS5zEQSyU"
+            },
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 91,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896659336429568",
+              "start": 68,
+              "url": "https://t.co/8kS5zEQSyU"
+            },
+            {
+              "display_url": "pic.x.com/8kS5zEQSyU",
+              "end": 91,
+              "expanded_url": "https://x.com/uomiyouyu/status/2112896698322469128/photo/1",
+              "media_key": "3_2112896674599432192",
+              "start": 68,
+              "url": "https://t.co/8kS5zEQSyU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112896698322469128",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112896631607902208"
+          },
+          {
+            "media_key": "3_2112896659336429568"
+          },
+          {
+            "media_key": "3_2112896674599432192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 758,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "晚上好，早上好，こんばんは、こんにちは\n我想要钱，我需要OD🤲\n欢迎同类互fo互转喵\n#爸爸活 #妈妈活 #电子女友 #线下 #门槛妹 https://t.co/8kS5zEQSyU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2113120880087949807",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 432,
+          "like_count": 2347,
+          "listed_count": 0,
+          "media_count": 218,
+          "tweet_count": 1916
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-09T16:32:57.000Z",
+        "description": "",
+        "id": "1877393089209516032",
+        "is_identity_verified": false,
+        "location": "Yokohama-shi Kanagawa",
+        "most_recent_tweet_id": "2113070590135607566",
+        "name": "リコ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062098399604989952/GF_hG0v6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 134,
+          "like_count": 819,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "uomiyouyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
