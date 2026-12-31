@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2000658943144812548",
+    "conversation_id": "2130270007133450255",
+    "created_at": "2026-12-08T11:55:22.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T12:55:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130270007133450255"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2098055160480280576",
+          "start": 3,
+          "username": "Y_0102_Zero"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130270007133450255",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126787845784539326",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Y_0102_Zero: 忘记了 过生日喵搞个抽奖\n季屿/Shima\n东方project/音游女/overdose/gal/偶尔画同人/日百\n喜欢我请给我钱让我吃饭 谢谢你们愿意看着我\n一等奖:绿中南海(折现20) 一位\n二等奖:11.27 一位\n三等奖:5.2 两位…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2634,
+        "media_key": "3_2126787822589988864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPeQaYaUAAb2km.jpg",
+        "width": 1766
+      },
+      {
+        "height": 1919,
+        "media_key": "3_2126787829808455681",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPeQ1RbYAEZB75.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126787835135156224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPeRJHaYAAj6Fd.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2126787840449363968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPeRc6awAA44xX.jpg",
+        "width": 1919
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000658943144812548",
+        "conversation_id": "2130270007133450255",
+        "created_at": "2026-12-08T11:55:22.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:55:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130270007133450255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2098055160480280576",
+              "start": 3,
+              "username": "Y_0102_Zero"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130270007133450255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126787845784539326",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Y_0102_Zero: 忘记了 过生日喵搞个抽奖\n季屿/Shima\n东方project/音游女/overdose/gal/偶尔画同人/日百\n喜欢我请给我钱让我吃饭 谢谢你们愿意看着我\n一等奖:绿中南海(折现20) 一位\n二等奖:11.27 一位\n三等奖:5.2 两位…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126787822589988864",
+            "3_2126787829808455681",
+            "3_2126787835135156224",
+            "3_2126787840449363968"
+          ]
+        },
+        "author_id": "2098055160480280576",
+        "conversation_id": "2126787845784539326",
+        "created_at": "2026-11-28T21:18:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126787845784539326"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N1f6iYpoo9",
+              "end": 164,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2126787845784539326/photo/1",
+              "media_key": "3_2126787822589988864",
+              "start": 141,
+              "url": "https://t.co/N1f6iYpoo9"
+            },
+            {
+              "display_url": "pic.x.com/N1f6iYpoo9",
+              "end": 164,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2126787845784539326/photo/2",
+              "media_key": "3_2126787829808455681",
+              "start": 141,
+              "url": "https://t.co/N1f6iYpoo9"
+            },
+            {
+              "display_url": "pic.x.com/N1f6iYpoo9",
+              "end": 164,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2126787845784539326/photo/3",
+              "media_key": "3_2126787835135156224",
+              "start": 141,
+              "url": "https://t.co/N1f6iYpoo9"
+            },
+            {
+              "display_url": "pic.x.com/N1f6iYpoo9",
+              "end": 164,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2126787845784539326/photo/4",
+              "media_key": "3_2126787840449363968",
+              "start": 141,
+              "url": "https://t.co/N1f6iYpoo9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126787845784539326",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126787822589988864"
+          },
+          {
+            "media_key": "3_2126787829808455681"
+          },
+          {
+            "media_key": "3_2126787835135156224"
+          },
+          {
+            "media_key": "3_2126787840449363968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3806,
+          "like_count": 157,
+          "quote_count": 2,
+          "reply_count": 92,
+          "retweet_count": 91
+        },
+        "reply_settings": "everyone",
+        "text": "忘记了 过生日喵搞个抽奖\n季屿/Shima\n东方project/音游女/overdose/gal/偶尔画同人/日百\n喜欢我请给我钱让我吃饭 谢谢你们愿意看着我\n一等奖:绿中南海(折现20) 一位\n二等奖:11.27 一位\n三等奖:5.2 两位\n转发评论关注点赞参与w \n12.8开 https://t.co/N1f6iYpoo9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "＝鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2130270007133450255",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 562,
+          "following_count": 431,
+          "like_count": 2484,
+          "listed_count": 0,
+          "media_count": 233,
+          "tweet_count": 2028
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T14:27:56.000Z",
+        "description": "もう二度と顔も見たくないってくらいに\n最低最悪な僕になれたかな？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shimakwaii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shimakwaii",
+                "start": 0,
+                "url": "https://t.co/pzP4rIUIMN"
+              }
+            ]
+          }
+        },
+        "id": "2098055160480280576",
+        "is_identity_verified": false,
+        "location": "幸せ？",
+        "most_recent_tweet_id": "2130085682681143488",
+        "name": "下手くそな恋も終わり",
+        "pinned_tweet_id": "2107668986762801364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098055160480280576/1792175521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 343,
+          "like_count": 27,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 806
+        },
+        "url": "https://t.co/pzP4rIUIMN",
+        "username": "Y_0102_Zero",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130584524581163008"
+      ],
+      "media_source_tweet_id": [
+        "2130584531384312297"
+      ]
+    },
+    "author_id": "2000658943144812548",
+    "conversation_id": "2134856237808484639",
+    "created_at": "2026-12-21T03:39:25.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T04:39:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134856237808484639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1678011242961846272",
+          "start": 3,
+          "username": "jiaaaa_5"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BX2sbhLhVz",
+          "end": 92,
+          "expanded_url": "https://x.com/jiaaaa_5/status/2130584531384312297/photo/1",
+          "media_key": "3_2130584524581163008",
+          "start": 69,
+          "url": "https://t.co/BX2sbhLhVz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134856237808484639",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130584524581163008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130584531384312297",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiaaaa_5: 🔝Doom/阿释\n💊🔪🩸🚬🎨🇭🇰\n10 ll 抑郁 Il 地雷 ll infp\n以下成分\n欢迎互fo互转🤲💕 https://t.co/BX2sbhLhVz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130584524581163008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFbVjea0AAvWB5.jpg",
+        "width": 1535
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130584524543438848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFbVjVbMAAN4_I.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2130584524551761921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFbVjXaMAEHxxw.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130584524581163008"
+          ],
+          "media_source_tweet_id": [
+            "2130584531384312297"
+          ]
+        },
+        "author_id": "2000658943144812548",
+        "conversation_id": "2134856237808484639",
+        "created_at": "2026-12-21T03:39:25.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T04:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134856237808484639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1678011242961846272",
+              "start": 3,
+              "username": "jiaaaa_5"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BX2sbhLhVz",
+              "end": 92,
+              "expanded_url": "https://x.com/jiaaaa_5/status/2130584531384312297/photo/1",
+              "media_key": "3_2130584524581163008",
+              "start": 69,
+              "url": "https://t.co/BX2sbhLhVz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134856237808484639",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130584524581163008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130584531384312297",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiaaaa_5: 🔝Doom/阿释\n💊🔪🩸🚬🎨🇭🇰\n10 ll 抑郁 Il 地雷 ll infp\n以下成分\n欢迎互fo互转🤲💕 https://t.co/BX2sbhLhVz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130584524581163008",
+            "3_2130584524543438848",
+            "3_2130584524551761921"
+          ]
+        },
+        "author_id": "1678011242961846272",
+        "conversation_id": "2130584531384312297",
+        "created_at": "2026-12-09T08:45:11.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:45:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130584531384312297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BX2sbhLhVz",
+              "end": 78,
+              "expanded_url": "https://x.com/jiaaaa_5/status/2130584531384312297/photo/1",
+              "media_key": "3_2130584524581163008",
+              "start": 55,
+              "url": "https://t.co/BX2sbhLhVz"
+            },
+            {
+              "display_url": "pic.x.com/BX2sbhLhVz",
+              "end": 78,
+              "expanded_url": "https://x.com/jiaaaa_5/status/2130584531384312297/photo/2",
+              "media_key": "3_2130584524543438848",
+              "start": 55,
+              "url": "https://t.co/BX2sbhLhVz"
+            },
+            {
+              "display_url": "pic.x.com/BX2sbhLhVz",
+              "end": 78,
+              "expanded_url": "https://x.com/jiaaaa_5/status/2130584531384312297/photo/3",
+              "media_key": "3_2130584524551761921",
+              "start": 55,
+              "url": "https://t.co/BX2sbhLhVz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130584531384312297",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130584524581163008"
+          },
+          {
+            "media_key": "3_2130584524543438848"
+          },
+          {
+            "media_key": "3_2130584524551761921"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 7790,
+          "like_count": 170,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "🔝Doom/阿释\n💊🔪🩸🚬🎨🇭🇰\n10 ll 抑郁 Il 地雷 ll infp\n以下成分\n欢迎互fo互转🤲💕 https://t.co/BX2sbhLhVz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-15T20:07:56.000Z",
+        "description": "＝鸦鸦\n无🚪只扩同类 私信封了\n扩扩请置顶帖赞赏码0.01备注微信号",
+        "id": "2000658943144812548",
+        "is_identity_verified": false,
+        "location": "尼古丁创造精神  酒精确定思想",
+        "most_recent_tweet_id": "2134856237808484639",
+        "name": "鸦",
+        "pinned_tweet_id": "2097705890682147024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000658943144812548/1765829483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000659703635025920/dQxLI0In_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 559,
+          "following_count": 432,
+          "like_count": 2481,
+          "listed_count": 0,
+          "media_count": 236,
+          "tweet_count": 2035
+        },
+        "url": "",
+        "username": "lzh20100626hh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-09T12:00:37.000Z",
+        "description": "=As/阿釋/Doom\nINFP 生理女 泛 微黃 💗茨木华扇💗\nNG 钱蛇 同价！不约线下\n🚪5.2 純綠v 解鎖小釋自動回覆💖",
+        "id": "1678011242961846272",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2134752648121516538",
+        "name": "As",
+        "pinned_tweet_id": "2130584531384312297",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1678011242961846272/1704467418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1835302827029377024/qQE3jNcz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 184,
+          "like_count": 401,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 354
+        },
+        "url": "",
+        "username": "jiaaaa_5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
